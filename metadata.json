@@ -1,0 +1,6 @@
+{
+  "name": "いっせーのーで！指スマAIカメラバトル",
+  "description": "MacのWebカメラを活用した、AI相手の本格「いっせーのーで！」（指スマ）対戦ゲーム。親指の立て・寝かせ状態をカメラが自動検出します！",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
