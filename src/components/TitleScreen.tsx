@@ -25,7 +25,7 @@ export default function TitleScreen({ difficulty, setDifficulty, onStartGame }: 
 
         <div className="flex flex-col gap-1">
           <h1 className="text-3xl md:text-5xl font-display font-extrabold text-white tracking-widest text-glow-cyan">
-            いっせーのーで！
+            指スマ！
           </h1>
           <span className="text-xl md:text-2xl font-display font-bold text-cyan-400 tracking-wider">
             指スマ AIカメラバトル
